@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+yoloenv/
+venv/
+env/
+
+# Datasets & videos
+data/
+*.mp4
+*.avi
+*.zip
+
+# YOLO outputs
+runs/
+yolov8*.pt
+
+# Generated data
+*.pkl
+
+# Trained models (large)
+models/*.pth
+
+# Backup/legacy
+noneed/
+
+# OS files
+.DS_Store
+Thumbs.db
